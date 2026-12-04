@@ -49,6 +49,22 @@
       "source": "NYS"
     },
     {
+      "id": "SOI 1272",
+      "agency": "CFS01",
+      "title": "SOI 1272 NY Kicks for ESD Capital Grant Awardees",
+      "status": "Advertised Only - Not in SFS",
+      "eligibility": "Governmental Entity, Not-For-Profit",
+      "dueDate": "01/08/2027 4:00PM EST",
+      "link": "https://ocfs.ny.gov/main/contracts/funding/",
+      "serviceArea": "Education Supports, Family Supports, Government Supports",
+      "award": "$600,000",
+      "awardDate": "01/15/2027",
+      "questionsDue": "12/15/2026",
+      "conference": "",
+      "loi": "",
+      "source": "NYS"
+    },
+    {
       "id": "SOI 1290",
       "agency": "CFS01",
       "title": "SOI 1290 NY Kicks for Not-for-Profits",
@@ -56,26 +72,10 @@
       "eligibility": "Governmental Entity, Not-For-Profit",
       "dueDate": "01/08/2027 4:00PM EST",
       "link": "https://ocfs.ny.gov/main/contracts/funding",
-      "serviceArea": "https://ocfs.ny.gov/main/contracts/funding",
+      "serviceArea": "Education Supports, Family Supports, Government Supports",
       "award": "$400,000",
-      "awardDate": "",
+      "awardDate": "01/15/2027",
       "questionsDue": "12/15/2026",
-      "conference": "",
-      "loi": "",
-      "source": "NYS"
-    },
-    {
-      "id": "EVT0000010",
-      "agency": "DCJ01",
-      "title": "ERPO Infrastructure and Implementation",
-      "status": "Advertised Only - Not in SFS",
-      "eligibility": "Governmental Entity",
-      "dueDate": "12/02/2026 12:00PM EST",
-      "link": "https://criminaljustice.ny.gov/ofpa/index.htm",
-      "serviceArea": "Justice Services, Public Safety Supports",
-      "award": "$19,500,000",
-      "awardDate": "01/27/2027",
-      "questionsDue": "10/21/2026",
       "conference": "",
       "loi": "",
       "source": "NYS"
@@ -129,22 +129,6 @@
       "source": "NYS"
     },
     {
-      "id": "CDD_INN_26",
-      "agency": "DDP01",
-      "title": "Innovations Grant Improving Cross-Systems Collab",
-      "status": "Advertised Only - Not in SFS",
-      "eligibility": "Governmental Entity, Not-For-Profit, Tribal Organization",
-      "dueDate": "11/30/2026 11:59PM EST",
-      "link": "https://cdd.ny.gov/funding",
-      "serviceArea": "Agricultural Supports, Education Supports, Environmental Supports, Family Supports, Government Supports, Health Services, Housing and Shelter Services, Justice Services, Public Safety Supports, Public Transportation Services, Workforce Development",
-      "award": "$300,000",
-      "awardDate": "12/15/2026",
-      "questionsDue": "11/12/2026",
-      "conference": "",
-      "loi": "",
-      "source": "NYS"
-    },
-    {
       "id": "CFCR4",
       "agency": "DEC01",
       "title": "Community Forest Conservation Round 4",
@@ -167,7 +151,7 @@
       "status": "Available",
       "eligibility": "Governmental Entity, Not-For-Profit, Tribal Organization",
       "dueDate": "11/02/2028 3:00PM EDT",
-      "link": "https://esupplier.sfs.ny.gov/psp/fscm/SUPPLIER/ERP/c/NY_SUPPUB_FL.AUC_RESP_INQ_AUC.GBL",
+      "link": "https://dec.ny.gov/environmental-protection/recycling-composting/organic-materials-management/funding-opportunities-for-organics-management#:~:text=Funding%20is%20provided%20on%20a,and%20October%20of%20each%20year",
       "serviceArea": "Environmental Supports",
       "award": "$2,000,000",
       "awardDate": "11/02/2028",
@@ -183,7 +167,7 @@
       "status": "Available",
       "eligibility": "Governmental Entity, Not-For-Profit, Tribal Organization",
       "dueDate": "11/02/2028 3:00PM EDT",
-      "link": "https://esupplier.sfs.ny.gov/psp/fscm/SUPPLIER/ERP/c/NY_SUPPUB_FL.AUC_RESP_INQ_AUC.GBL",
+      "link": "https://dec.ny.gov/environmental-protection/recycling-composting/organic-materials-management/funding-opportunities-for-organics-management#:~:text=Funding%20is%20provided%20on%20a,and%20October%20of%20each%20year",
       "serviceArea": "Environmental Supports",
       "award": "$4,000,000",
       "awardDate": "11/02/2028",
@@ -305,18 +289,18 @@
       "source": "NYS"
     },
     {
-      "id": "GCEW-EV",
+      "id": "OSH T E",
       "agency": "DOL01",
-      "title": "NYSDOL OJET GCEW-EV",
+      "title": "OSH TE 2027-2028",
       "status": "Available",
       "eligibility": "For Profit, Governmental Entity, Not-For-Profit",
-      "dueDate": "12/03/2026 4:00PM EST",
-      "link": "https://dol.ny.gov/funding-opportunities",
+      "dueDate": "01/08/2027 4:00PM EST",
+      "link": "https://dol.ny.gov/bc/hab",
       "serviceArea": "Workforce Development",
-      "award": "$7,000,000",
-      "awardDate": "05/11/2026",
-      "questionsDue": "05/15/2026",
-      "conference": "An Applicant Workshop will be held virtually on May 4, 2026, from 10:30 AM -12:00 PM to answer prospective questions.",
+      "award": "$10,900,000",
+      "awardDate": "03/24/2027",
+      "questionsDue": "12/11/2026",
+      "conference": "",
       "loi": "",
       "source": "NYS"
     },
@@ -337,22 +321,6 @@
       "source": "NYS"
     },
     {
-      "id": "EVT0000013",
-      "agency": "OAS01",
-      "title": "SETT 26024 - Non-Medical Transportation",
-      "status": "Advertised Only - Not in SFS",
-      "eligibility": "Governmental Entity, Not-For-Profit",
-      "dueDate": "12/03/2026 4:00PM EST",
-      "link": "https://www.nyscr.ny.gov/Ads/Details/2140604?crumbs=%5B%7B%22Url%22%3A%22%2FAds%2FMyAds%3FGovernmentId%3D999%5Cu0026Status%3DOpen%22,%22Title%22%3A%22Open%20Ads%22%7D%5D",
-      "serviceArea": "Health Services",
-      "award": "$600,000",
-      "awardDate": "01/01/2027",
-      "questionsDue": "12/02/2026",
-      "conference": "",
-      "loi": "",
-      "source": "NYS"
-    },
-    {
       "id": "MH253021",
       "agency": "OMH01",
       "title": "Crisis Stabilization Centers",
@@ -364,6 +332,22 @@
       "award": "$13,000,000",
       "awardDate": "",
       "questionsDue": "10/29/2026",
+      "conference": "",
+      "loi": "",
+      "source": "NYS"
+    },
+    {
+      "id": "MH263043",
+      "agency": "OMH01",
+      "title": "HealthySteps 2026 EXPANSION Round Two",
+      "status": "Available",
+      "eligibility": "For Profit, Governmental Entity, Individual, Not-For-Profit, Tribal Organization",
+      "dueDate": "02/02/2027 1:00PM EST",
+      "link": "https://omh.ny.gov/omhweb/rfp/",
+      "serviceArea": "Family Supports, Health Services",
+      "award": "$13,088,223",
+      "awardDate": "02/23/2027",
+      "questionsDue": "12/22/2026",
       "conference": "",
       "loi": "",
       "source": "NYS"
@@ -433,6 +417,6 @@
       "source": "NYS"
     }
   ],
-  "fetched": "2026-11-30T20:48:36.622Z",
-  "count": 27
+  "fetched": "2026-12-04T06:55:42.036Z",
+  "count": 26
 }
