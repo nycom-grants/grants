@@ -113,22 +113,6 @@
       "source": "NYS"
     },
     {
-      "id": "CDD-HA-27",
-      "agency": "DDP01",
-      "title": "Health Advocate Training",
-      "status": "Advertised Only - Not in SFS",
-      "eligibility": "Governmental Entity, Not-For-Profit, Tribal Organization",
-      "dueDate": "12/04/2026 11:59PM EST",
-      "link": "https://cdd.ny.gov/funding",
-      "serviceArea": "Health Services",
-      "award": "$450,000",
-      "awardDate": "02/10/2027",
-      "questionsDue": "11/12/2026",
-      "conference": "",
-      "loi": "",
-      "source": "NYS"
-    },
-    {
       "id": "CFCR4",
       "agency": "DEC01",
       "title": "Community Forest Conservation Round 4",
@@ -417,6 +401,6 @@
       "source": "NYS"
     }
   ],
-  "fetched": "2026-12-04T06:55:42.036Z",
-  "count": 26
+  "fetched": "2026-12-07T21:21:48.310Z",
+  "count": 25
 }
