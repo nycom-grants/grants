@@ -33,6 +33,22 @@
       "source": "NYS"
     },
     {
+      "id": "MANRRS27",
+      "agency": "AGM01",
+      "title": "RFA0428 Collegiate and University MANRRS- FY26-27",
+      "status": "Advertised Only - Not in SFS",
+      "eligibility": "Governmental Entity, Not-For-Profit, Tribal Organization",
+      "dueDate": "05/14/2027 4:00PM EDT",
+      "link": "https://agriculture.ny.gov/funding-opportunities",
+      "serviceArea": "https://agriculture.ny.gov/funding-opportunities",
+      "award": "$151,707.20",
+      "awardDate": "",
+      "questionsDue": "04/30/2027",
+      "conference": "agriculture.ny.gov/funding-opportunities",
+      "loi": "",
+      "source": "NYS"
+    },
+    {
       "id": "RSFI26",
       "agency": "AGM01",
       "title": "Regional School Food Infrastructure Grant Program",
@@ -401,6 +417,6 @@
       "source": "NYS"
     }
   ],
-  "fetched": "2026-12-07T21:21:48.310Z",
-  "count": 25
+  "fetched": "2026-12-11T01:02:55.716Z",
+  "count": 26
 }
