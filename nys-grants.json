@@ -97,22 +97,6 @@
       "source": "NYS"
     },
     {
-      "id": "CDD-FEN-27",
-      "agency": "DDP01",
-      "title": "Fatherhood Engagement Network RFP",
-      "status": "Advertised Only - Not in SFS",
-      "eligibility": "Governmental Entity, Not-For-Profit, Tribal Organization",
-      "dueDate": "12/11/2026 11:59PM EST",
-      "link": "https://cdd.ny.gov/funding",
-      "serviceArea": "Education Supports, Family Supports",
-      "award": "$750,000",
-      "awardDate": "01/29/2027",
-      "questionsDue": "11/19/2026",
-      "conference": "",
-      "loi": "",
-      "source": "NYS"
-    },
-    {
       "id": "CDD-GST-27",
       "agency": "DDP01",
       "title": "Grief Support Toolkit for People with Developmenta",
@@ -289,6 +273,22 @@
       "source": "NYS"
     },
     {
+      "id": "EVT0000007",
+      "agency": "DOL01",
+      "title": "Criminal Wage Theft Investigations (CWTI) Grant",
+      "status": "Available",
+      "eligibility": "Governmental Entity",
+      "dueDate": "01/13/2027 5:00PM EST",
+      "link": "https://dol.ny.gov/contract-bid-grant-opportunities/wti/soi",
+      "serviceArea": "Government Supports, Justice Services",
+      "award": "$5,000,000",
+      "awardDate": "03/02/2027",
+      "questionsDue": "12/22/2026",
+      "conference": "Criminal Wage Theft",
+      "loi": "10/19/2026",
+      "source": "NYS"
+    },
+    {
       "id": "OSH T E",
       "agency": "DOL01",
       "title": "OSH TE 2027-2028",
@@ -310,11 +310,11 @@
       "title": "RFA ATL-26019 - PMHAG",
       "status": "Advertised Only - Not in SFS",
       "eligibility": "Governmental Entity, Not-For-Profit",
-      "dueDate": "01/06/2027 4:00PM EST",
+      "dueDate": "01/19/2027 4:00PM EST",
       "link": "https://www.nyscr.ny.gov/Ads/MyAds?GovernmentId=999&AssigneeId=7d91bc2c-62fc-4261-8e21-c60decb073d7&Status=Open",
       "serviceArea": "Government Supports, Health Services",
       "award": "$15,000,000",
-      "awardDate": "02/18/2027",
+      "awardDate": "03/08/2027",
       "questionsDue": "11/25/2026",
       "conference": "Prevention & Mitigation of Harms Associated with Gambling",
       "loi": "",
@@ -401,6 +401,22 @@
       "source": "NYS"
     },
     {
+      "id": "ZBGACAP26",
+      "agency": "PRK01",
+      "title": "ZBGA Capital Grant Program - FY 2026-27",
+      "status": "Available",
+      "eligibility": "Governmental Entity, Not-For-Profit",
+      "dueDate": "03/05/2027 4:00PM EST",
+      "link": "https://parks.ny.gov/grants/zbga-capital-grant-program",
+      "serviceArea": "Education Supports, Environmental Supports",
+      "award": "$10,000,000",
+      "awardDate": "04/30/2027",
+      "questionsDue": "03/05/2027",
+      "conference": "",
+      "loi": "03/05/2027",
+      "source": "NYS"
+    },
+    {
       "id": "VENTURE_VI",
       "agency": "TDA01",
       "title": "Venture VI Program for SNAP Participants",
@@ -417,6 +433,6 @@
       "source": "NYS"
     }
   ],
-  "fetched": "2026-12-11T01:02:55.716Z",
-  "count": 26
+  "fetched": "2026-12-14T16:11:04.062Z",
+  "count": 27
 }
