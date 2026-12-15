@@ -257,22 +257,6 @@
       "source": "NYS"
     },
     {
-      "id": "RCHSVS27",
-      "agency": "DOH01",
-      "title": "RFA#20815: NYS Resource Center for Hospital SVS",
-      "status": "Available",
-      "eligibility": "For Profit, Governmental Entity, Not-For-Profit",
-      "dueDate": "12/17/2026 4:00PM EST",
-      "link": "https://esupplier.sfs.ny.gov/psp/fscm/SUPPLIER/ERP/c/NY_SUPPUB_FL.AUC_RESP_INQ_AUC.GBL",
-      "serviceArea": "Health Services",
-      "award": "$5,000,000",
-      "awardDate": "04/01/2027",
-      "questionsDue": "11/05/2026",
-      "conference": "",
-      "loi": "11/05/2026",
-      "source": "NYS"
-    },
-    {
       "id": "EVT0000007",
       "agency": "DOL01",
       "title": "Criminal Wage Theft Investigations (CWTI) Grant",
@@ -433,6 +417,6 @@
       "source": "NYS"
     }
   ],
-  "fetched": "2026-12-14T16:11:04.062Z",
-  "count": 27
+  "fetched": "2026-12-15T04:24:53.260Z",
+  "count": 26
 }
