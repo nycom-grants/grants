@@ -1,22 +1,6 @@
 {
   "grants": [
     {
-      "id": "AFTYP3",
-      "agency": "AGM01",
-      "title": "2027 TYCLF",
-      "status": "Available",
-      "eligibility": "Governmental Entity, Not-For-Profit, Tribal Organization",
-      "dueDate": "12/15/2026 4:00PM EST",
-      "link": "https://agriculture.ny.gov/funding-opportunities",
-      "serviceArea": "Agricultural Supports, Education Supports, Family Supports, Public Transportation Services",
-      "award": "$475,000",
-      "awardDate": "",
-      "questionsDue": "11/04/2026",
-      "conference": "agriculture.ny.gov/funding-opportunities",
-      "loi": "",
-      "source": "NYS"
-    },
-    {
       "id": "FPIG20",
       "agency": "AGM01",
       "title": "Round 20 Farmland Protection Implementation Grants",
@@ -241,6 +225,22 @@
       "source": "NYS"
     },
     {
+      "id": "REUSE 2026",
+      "agency": "DEC01",
+      "title": "Reuse and Repair Initiatives 2026",
+      "status": "Available",
+      "eligibility": "Governmental Entity, Not-For-Profit, Tribal Organization",
+      "dueDate": "04/14/2027 3:00PM EDT",
+      "link": "https://esupplier.sfs.ny.gov/psp/fscm/SUPPLIER/ERP/c/NY_SUPPUB_FL.AUC_RESP_INQ_AUC.GBL",
+      "serviceArea": "Environmental Supports",
+      "award": "$2,000,000",
+      "awardDate": "07/15/2027",
+      "questionsDue": "03/15/2027",
+      "conference": "meetny-gov.webex.com/weblink/register/r76e1a681cb07bd33203cf05e1bf21a61",
+      "loi": "",
+      "source": "NYS"
+    },
+    {
       "id": "DWFRFA2028",
       "agency": "DOH01",
       "title": "Drinking Water Fluoridation RFA",
@@ -310,7 +310,7 @@
       "title": "Crisis Stabilization Centers",
       "status": "Available",
       "eligibility": "For Profit, Governmental Entity, Not-For-Profit",
-      "dueDate": "12/29/2026 2:00PM EST",
+      "dueDate": "01/12/2027 2:00PM EST",
       "link": "https://omh.ny.gov/omhweb/rfp/",
       "serviceArea": "Health Services",
       "award": "$13,000,000",
@@ -349,6 +349,22 @@
       "awardDate": "03/22/2027",
       "questionsDue": "12/03/2026",
       "conference": "FSS RFA 2027 Region 5",
+      "loi": "",
+      "source": "NYS"
+    },
+    {
+      "id": "OPDFSS2691",
+      "agency": "OPD01",
+      "title": "FSS RFA 2027 Region 1",
+      "status": "Advertised Only - Not in SFS",
+      "eligibility": "Governmental Entity, Not-For-Profit, Tribal Organization",
+      "dueDate": "02/02/2027 4:00PM EST",
+      "link": "https://opwdd.ny.gov/procurement-opportunities",
+      "serviceArea": "Family Supports",
+      "award": "$6,881,685",
+      "awardDate": "04/12/2027",
+      "questionsDue": "01/05/2027",
+      "conference": "FSS RFA 2027 Region 1",
       "loi": "",
       "source": "NYS"
     },
@@ -417,6 +433,6 @@
       "source": "NYS"
     }
   ],
-  "fetched": "2026-12-15T04:24:53.260Z",
-  "count": 26
+  "fetched": "2026-12-17T14:54:31.869Z",
+  "count": 27
 }
