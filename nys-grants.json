@@ -1,6 +1,22 @@
 {
   "grants": [
     {
+      "id": "EVT0000004",
+      "agency": "AGM01",
+      "title": "Apple Marketing Order RFP0427",
+      "status": "Advertised Only - Not in SFS",
+      "eligibility": "For Profit, Governmental Entity, Individual, Not-For-Profit, Tribal Organization",
+      "dueDate": "01/15/2027 3:00PM EST",
+      "link": "https://agriculture.ny.gov/funding-opportunities",
+      "serviceArea": "Agricultural Supports, Education Supports, Environmental Supports",
+      "award": "$1,900,000",
+      "awardDate": "",
+      "questionsDue": "12/28/2026",
+      "conference": "agriculture.ny.gov/funding-opportunities",
+      "loi": "",
+      "source": "NYS"
+    },
+    {
       "id": "FPIG20",
       "agency": "AGM01",
       "title": "Round 20 Farmland Protection Implementation Grants",
@@ -81,22 +97,6 @@
       "source": "NYS"
     },
     {
-      "id": "CDD-GST-27",
-      "agency": "DDP01",
-      "title": "Grief Support Toolkit for People with Developmenta",
-      "status": "Advertised Only - Not in SFS",
-      "eligibility": "Governmental Entity, Tribal Organization",
-      "dueDate": "12/18/2026 11:59PM EST",
-      "link": "https://https//cdd.ny.gov/grant-opportunity-announcement-grief-support-toolkit-people-developmental-disabilities",
-      "serviceArea": "Family Supports, Health Services",
-      "award": "$400,000",
-      "awardDate": "02/01/2027",
-      "questionsDue": "11/13/2026",
-      "conference": "",
-      "loi": "",
-      "source": "NYS"
-    },
-    {
       "id": "CFCR4",
       "agency": "DEC01",
       "title": "Community Forest Conservation Round 4",
@@ -145,70 +145,6 @@
       "source": "NYS"
     },
     {
-      "id": "HRE50 2026",
-      "agency": "DEC01",
-      "title": "HRE Round 50 Tributary Restoration and Resiliency",
-      "status": "Available",
-      "eligibility": "Governmental Entity, Not-For-Profit, Tribal Organization",
-      "dueDate": "12/17/2026 3:00PM EST",
-      "link": "https://esupplier.sfs.ny.gov/psp/fscm/SUPPLIER/ERP/c/NY_SUPPUB_FL.AUC_RESP_INQ_AUC.GBL",
-      "serviceArea": "Environmental Supports",
-      "award": "$400,000",
-      "awardDate": "04/16/2027",
-      "questionsDue": "12/10/2026",
-      "conference": "meetny-gov.webex.com/weblink/register/rc1316ce407c2435fe7db03f903b1e5f4",
-      "loi": "",
-      "source": "NYS"
-    },
-    {
-      "id": "HRER49",
-      "agency": "DEC01",
-      "title": "HRE Round 49 River Access",
-      "status": "Available",
-      "eligibility": "Governmental Entity, Not-For-Profit, Tribal Organization",
-      "dueDate": "12/17/2026 3:00PM EST",
-      "link": "https://esupplier.sfs.ny.gov/psp/fscm/SUPPLIER/ERP/c/NY_SUPPUB_FL.AUC_RESP_INQ_AUC.GBL",
-      "serviceArea": "Environmental Supports",
-      "award": "$250,000",
-      "awardDate": "06/15/2027",
-      "questionsDue": "12/10/2026",
-      "conference": "meetny-gov.webex.com/weblink/register/r02083b69f18128c4acbc0579f9ec1e19",
-      "loi": "",
-      "source": "NYS"
-    },
-    {
-      "id": "HRER51",
-      "agency": "DEC01",
-      "title": "HRE Round 51 Local Stewardship Planning",
-      "status": "Available",
-      "eligibility": "Governmental Entity, Not-For-Profit, Tribal Organization",
-      "dueDate": "12/17/2026 3:00PM EST",
-      "link": "https://esupplier.sfs.ny.gov/psp/fscm/SUPPLIER/ERP/c/NY_SUPPUB_FL.AUC_RESP_INQ_AUC.GBL",
-      "serviceArea": "Environmental Supports",
-      "award": "$350,000",
-      "awardDate": "05/01/2027",
-      "questionsDue": "12/10/2026",
-      "conference": "meetny-gov.webex.com/weblink/register/rc1316ce407c2435fe7db03f903b1e5f4",
-      "loi": "",
-      "source": "NYS"
-    },
-    {
-      "id": "HRER52",
-      "agency": "DEC01",
-      "title": "HRE Round 52 Grants for River Education",
-      "status": "Available",
-      "eligibility": "Governmental Entity, Not-For-Profit, Tribal Organization",
-      "dueDate": "12/17/2026 3:00PM EST",
-      "link": "https://esupplier.sfs.ny.gov/psp/fscm/SUPPLIER/ERP/c/NY_SUPPUB_FL.AUC_RESP_INQ_AUC.GBL",
-      "serviceArea": "Environmental Supports",
-      "award": "$250,000",
-      "awardDate": "06/15/2027",
-      "questionsDue": "12/10/2026",
-      "conference": "meetny-gov.webex.com/weblink/register/r02083b69f18128c4acbc0579f9ec1e19",
-      "loi": "",
-      "source": "NYS"
-    },
-    {
       "id": "MWRR 2024",
       "agency": "DEC01",
       "title": "Municipal Waste Reduction and Rcycling. Prgrm. 24",
@@ -252,6 +188,22 @@
       "award": "$2,500,000",
       "awardDate": "06/09/2026",
       "questionsDue": "09/25/2028",
+      "conference": "",
+      "loi": "",
+      "source": "NYS"
+    },
+    {
+      "id": "SHH2027",
+      "agency": "DOH01",
+      "title": "RFA #20898: Sexual Health Hotline",
+      "status": "Available",
+      "eligibility": "Governmental Entity, Not-For-Profit",
+      "dueDate": "02/09/2027 4:00PM EST",
+      "link": "https://esupplier.sfs.ny.gov/psp/fscm/SUPPLIER/ERP/c/NY_SUPPUB_FL.AUC_RESP_INQ_AUC.GBL",
+      "serviceArea": "Health Services",
+      "award": "$1,100,000",
+      "awardDate": "06/01/2027",
+      "questionsDue": "01/06/2026",
       "conference": "",
       "loi": "",
       "source": "NYS"
@@ -433,6 +385,6 @@
       "source": "NYS"
     }
   ],
-  "fetched": "2026-12-17T14:54:31.869Z",
-  "count": 27
+  "fetched": "2026-12-21T17:33:09.438Z",
+  "count": 24
 }
