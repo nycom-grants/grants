@@ -277,8 +277,8 @@
       "id": "dec-community-forest-conservation-grants",
       "title": "Community Forest Conservation Grants",
       "agency": "NYS Department of Environmental Conservation",
-      "status": "Closed",
-      "dueDate": "",
+      "status": "Available",
+      "dueDate": "January 29, 2027",
       "eligibility": "MUNI",
       "link": "https://dec.ny.gov/nature/open-space/community-forest-conservation-grant-program",
       "source": "DEC"
@@ -317,12 +317,11 @@
       "id": "dec-open-space-conservation-grant-program",
       "title": "Open Space Conservation Grant Program",
       "agency": "NYS Department of Environmental Conservation",
-      "status": "Available",
-      "dueDate": "April 15",
+      "status": "Closed",
+      "dueDate": "",
       "eligibility": "MUNI, NFP, OT",
       "link": "https://dec.ny.gov/nature/open-space/open-space-conservation-grant",
-      "source": "DEC",
-      "noYear": true
+      "source": "DEC"
     },
     {
       "id": "dec-establishing-large-forests-reimbursement",
@@ -518,7 +517,7 @@
       "manual": true
     }
   ],
-  "fetched": "2026-12-21T18:23:01.382Z",
+  "fetched": "2026-12-24T16:01:17.085Z",
   "count": 51,
   "sources": {
     "efc": 5,
