@@ -225,6 +225,22 @@
       "source": "NYS"
     },
     {
+      "id": "EVT0000008",
+      "agency": "DOL01",
+      "title": "Solicitation of Interest (SOI) 2027-1",
+      "status": "Advertised Only - Not in SFS",
+      "eligibility": "For Profit, Governmental Entity, Not-For-Profit",
+      "dueDate": "02/05/2027 5:00PM EST",
+      "link": "https://dol.ny.gov/funding-opportunities",
+      "serviceArea": "Workforce Development",
+      "award": "$8,000,000",
+      "awardDate": "",
+      "questionsDue": "02/01/2027",
+      "conference": "",
+      "loi": "02/05/2027",
+      "source": "NYS"
+    },
+    {
       "id": "OSH T E",
       "agency": "DOL01",
       "title": "OSH TE 2027-2028",
@@ -385,6 +401,6 @@
       "source": "NYS"
     }
   ],
-  "fetched": "2026-12-24T15:24:42.121Z",
-  "count": 24
+  "fetched": "2026-12-28T18:29:16.929Z",
+  "count": 25
 }
