@@ -1,25 +1,24 @@
 {
   "grants": [
     {
+      "id": "efc-clean-vessel-assistance-progra",
+      "title": "Clean Vessel Assistance Program",
+      "agency": "NYS Environmental Facilities Corporation",
+      "status": "Available",
+      "dueDate": "",
+      "description": "Reimbursement grants to marinas for the installation, renovation & replacement of pumpout stations.",
+      "link": "https://efc.ny.gov/clean-vessel",
+      "source": "EFC"
+    },
+    {
       "id": "efc-clean-water-for-housing",
       "title": "Clean Water for Housing",
       "agency": "NYS Environmental Facilities Corporation",
       "status": "Available",
       "dueDate": "",
-      "description": "$225M in grants available to support the municipal water systems needed to build housing.",
+      "description": "Grants to support the municipal water systems needed to build housing.",
       "link": "https://efc.ny.gov/clean-water-housing",
       "source": "EFC"
-    },
-    {
-      "id": "efc-water-infrastructure-improveme",
-      "title": "Water Infrastructure Improvement and Intermunicipal Grants",
-      "agency": "NYS Environmental Facilities Corporation",
-      "status": "Closed",
-      "dueDate": "July 27",
-      "description": "Competitive grants that empower municipalities to undertake water quality projects crucial to safeguarding public health, protecting the environment, bolstering climate readiness, and promoting economic development.",
-      "link": "https://efc.ny.gov/wiia",
-      "source": "EFC",
-      "noYear": true
     },
     {
       "id": "efc-green-resiliency-grants-and-gr",
@@ -44,14 +43,26 @@
       "noYear": true
     },
     {
-      "id": "efc-clean-vessel-assistance-progra",
-      "title": "Clean Vessel Assistance Program",
+      "id": "efc-water-infrastructure-improveme",
+      "title": "Water Infrastructure Improvement and Intermunicipal Grants",
+      "agency": "NYS Environmental Facilities Corporation",
+      "status": "Closed",
+      "dueDate": "July 27",
+      "description": "Competitive grants that empower municipalities to undertake water quality projects crucial to safeguarding public health, protecting the environment, bolstering climate readiness, and promoting economic development.",
+      "link": "https://efc.ny.gov/wiia",
+      "source": "EFC",
+      "noYear": true
+    },
+    {
+      "id": "efc-secure-cybersecurity-grants",
+      "title": "SECURE Cybersecurity Grants",
       "agency": "NYS Environmental Facilities Corporation",
       "status": "Available",
-      "dueDate": "",
-      "description": "Reimbursement grants to marinas for the installation, renovation & replacement of pumpout stations.",
-      "link": "https://efc.ny.gov/clean-vessel",
-      "source": "EFC"
+      "dueDate": "April 2",
+      "description": "SECURE grants provide funding for cybersecurity assessments and implementation of cybersecurity controls at drinking water and wastewater utilities, ensuring support for communities at every stage in the process of strengthening their cyber resiliency.",
+      "link": "https://efc.ny.gov/cybersecurity-hub",
+      "source": "EFC",
+      "noYear": true
     },
     {
       "id": "parks-environmental-protection-fund",
@@ -517,13 +528,13 @@
       "manual": true
     }
   ],
-  "fetched": "2026-12-28T19:36:00.230Z",
-  "count": 51,
+  "fetched": "2026-12-31T16:53:56.497Z",
+  "count": 52,
   "sources": {
-    "efc": 5,
+    "efc": 6,
     "parks": 10,
     "dec": 22,
     "manual": 14
   },
-  "_manualEntriesNote": "Grants 38-51 in the array above (marked \"manual\": true) are hand-maintained entries (HCR always; Parks only when this run's scraper didn't return a matching title) — preserved as a fallback, superseded automatically whenever the scraper produces the same title fresh."
+  "_manualEntriesNote": "Grants 39-52 in the array above (marked \"manual\": true) are hand-maintained entries (HCR always; Parks only when this run's scraper didn't return a matching title) — preserved as a fallback, superseded automatically whenever the scraper produces the same title fresh."
 }
