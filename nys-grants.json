@@ -193,6 +193,22 @@
       "source": "NYS"
     },
     {
+      "id": "RCHSVS27R",
+      "agency": "DOH01",
+      "title": "#20911 NYS Rsrc Cntr for Hosp Sexual Violence Svcs",
+      "status": "Available",
+      "eligibility": "Governmental Entity, Not-For-Profit",
+      "dueDate": "02/17/2027 4:00PM EST",
+      "link": "https://https//www.health.ny.gov/funding/",
+      "serviceArea": "Government Supports, Health Services",
+      "award": "$5,000,000",
+      "awardDate": "04/01/2027",
+      "questionsDue": "01/12/2027",
+      "conference": "",
+      "loi": "",
+      "source": "NYS"
+    },
+    {
       "id": "SHH2027",
       "agency": "DOH01",
       "title": "RFA #20898: Sexual Health Hotline",
@@ -369,6 +385,22 @@
       "source": "NYS"
     },
     {
+      "id": "RTPED27",
+      "agency": "PRK01",
+      "title": "Trails Education Funding",
+      "status": "Available",
+      "eligibility": "Governmental Entity, Not-For-Profit",
+      "dueDate": "03/01/2027 5:00PM EST",
+      "link": "https://parks.ny.gov/get-involved/grants/trails-education-funding",
+      "serviceArea": "Education Supports, Environmental Supports, Government Supports",
+      "award": "$100,000",
+      "awardDate": "04/01/2027",
+      "questionsDue": "01/15/2027",
+      "conference": "",
+      "loi": "",
+      "source": "NYS"
+    },
+    {
       "id": "ZBGACAP26",
       "agency": "PRK01",
       "title": "ZBGA Capital Grant Program - FY 2026-27",
@@ -401,6 +433,6 @@
       "source": "NYS"
     }
   ],
-  "fetched": "2026-12-28T18:29:16.929Z",
-  "count": 25
+  "fetched": "2026-12-31T16:01:56.076Z",
+  "count": 27
 }
